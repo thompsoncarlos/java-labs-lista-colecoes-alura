@@ -1,4 +1,4 @@
-package br.com.alura.screenmatch.desafio03;
+package br.com.alura.screenmatch.desafio01;
 
 public class Pessoa {
     private String nome;
